@@ -7,8 +7,6 @@ Name: Daniel
 
 Age: 26 
 
-![Daniel Persona](https://static.pexels.com/photos/36776/fitness-strength-strong-male.jpg)
-
 Occupation: A personal trainer from Auckland, New Zealand.
 He has completed his Bachelor of Sports and Exercise degree three years ago. He has been practising his profession for at least two years now. The clients he works with range from high-intensity athletes to local Joes looking to get a start at a healthier lifestyle. As of part of his line work, he has to evaluate all the different clients that he has to deal with and provide specialized training schemes for them.
 
