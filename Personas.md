@@ -14,4 +14,6 @@ His interest in sports and exercise comes from his background in being a star at
 
 To ensure that he is able to satisfy his client’s needs, he works hard and tries to be as efficient as possible. This, however, results in a very restrictive time-frame for a social life. To manage all of this, he constantly uses his phone, tablet, and smartwatch to ensure that everything is scheduled, and he is reminded of all the things he needs to do.
 
+He is curious about New Zealand's overall performance throughout the past 10 years.
+
 ###Secondary Persona – To be continued
