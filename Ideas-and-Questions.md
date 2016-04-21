@@ -1,7 +1,9 @@
 ### Ideas and Questions
 
 Q1. 
-Team Performances throughout the years?
+Team Performance throughout the years
+-Is Australia getting better or worst?
+-Who had a better 10 year streak, Australia or New Zealand
 
 ### Useful Links
 
