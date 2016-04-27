@@ -1,6 +1,6 @@
 ## Anonymous Survey Questions
 
-1. Are you male or female?
+1. Please Specify Gender (Male, Female, LGBT, etc or other (__specify__))
 2. Pick an age group.
 3. How much do you know about cricket? (1 to 10, 1=Nothing and 10=I am well informed)
 4. Do you play cricket?
