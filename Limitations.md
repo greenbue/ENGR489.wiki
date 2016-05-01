@@ -9,7 +9,7 @@
 ### JQuery Click Simulation
 With the current Jquery library, simulating user clicks are very limiting.
 I had to research and read through the Jquery documentation. Current implementation would click the DOM objects but the associated events would not trigger. I am assuming that this is due to the event not propagating correctly.
-However, there was a solution that was being worked on by the Jquery team that is somehow not well known yet.
+However, there was a solution that was being worked on by the Jquery team.
 https://github.com/jquery/jquery-simulate/blob/master/jquery.simulate.js
 
 This separate simulate library makes it easier to reproduce the click events that will trigger all associated events.
