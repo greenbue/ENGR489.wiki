@@ -19,3 +19,7 @@
 - [x] Design is insensitive to color-deficient viewers; red and green used for essential contrasts
 - [ ] Type is clotted, overbearing
 - [ ] Type is all capitals, sans serif
+
+
+
+http://understandinggraphics.com/design/designing-for-color-blindness/
