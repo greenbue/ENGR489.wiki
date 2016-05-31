@@ -5,4 +5,4 @@
 - Saturate colors, test color contrast.
 
 ## May 31, 2016
-- Better color contrast, high saturation
+- Muddy colors -> Better color contrast, high saturation
