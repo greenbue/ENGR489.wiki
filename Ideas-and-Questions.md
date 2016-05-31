@@ -10,3 +10,6 @@ Team Performance throughout the years
 http://www.codeproject.com/Articles/693841/Making-Dashboards-with-Dc-js-Part-Using-Crossfil
 
 https://github.com/dc-js/dc.js/blob/master/web/docs/api-latest.md#dc.compositeChart
+
+
+Support dynamic labels OR limit selections to "Team" to just one.
