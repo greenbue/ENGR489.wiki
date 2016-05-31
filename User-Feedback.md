@@ -3,3 +3,6 @@
 - I do not know when something is selected or deselected. Use simple but darker colors.
 - The user was somewhat colorblind. It was hard for him to see pastel colors on the screen.
 - Saturate colors, test color contrast.
+
+## May 31, 2016
+- Better color contrast, high saturation
