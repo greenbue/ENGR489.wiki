@@ -6,3 +6,4 @@
 
 ## May 31, 2016
 - Muddy colors -> Better color contrast, high saturation
+- Team charts - should only be able to filter using 1 team
