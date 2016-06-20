@@ -13,3 +13,7 @@ https://github.com/dc-js/dc.js/blob/master/web/docs/api-latest.md#dc.compositeCh
 
 
 Support dynamic labels OR limit selections to "Team" to just one.
+
+
+
+https://github.com/dc-js/dc.js/wiki/FAQ
