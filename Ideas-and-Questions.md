@@ -17,3 +17,5 @@ Support dynamic labels OR limit selections to "Team" to just one.
 
 
 https://github.com/dc-js/dc.js/wiki/FAQ
+
+http://www.edwardtufte.com/bboard/q-and-a-fetch-msg?msg_id=0000HT
