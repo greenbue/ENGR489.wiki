@@ -20,5 +20,6 @@ a specific ground Overall success rate of a team
 - [ ] Add a chart that allows filtering by grounds
 
 Any stats to help with understanding the performance of the current team against the team that they are playing or going to play
+- [x] **Whole system pretty much displays "any stats"**, allows the user to create a 1v1 matchup or 1vMANY matchup (To see how their performance is going overall)** 
 
 Did weather play a part in the result of a game? (No weather data associated with what is available to us)
