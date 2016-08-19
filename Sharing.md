@@ -1,5 +1,7 @@
 ##Passing Params
-Params in this format = ?team1=New Zealand&team2=Australia&opposition1=New Zealand&opposition1=Pakistan
+Params in this format:
+
+_?team1=New Zealand&team2=Australia&opposition1=New Zealand&opposition1=Pakistan_
 
 
     var getUrlParameter = function getUrlParameter(sParam) {
