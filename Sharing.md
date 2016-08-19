@@ -1,4 +1,6 @@
 ##Passing Params
+Params in this format = ?team1=New Zealand&team2=Australia&opposition1=New Zealand&opposition1=Pakistan
+
 
     var getUrlParameter = function getUrlParameter(sParam) {
         var sPageURL = decodeURIComponent(window.location.search.substring(1)),
